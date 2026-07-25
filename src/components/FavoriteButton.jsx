@@ -21,9 +21,7 @@ export default function FavoriteButton({ movie }) {
       <Heart
         size={22}
         className={`transition ${
-          favorite
-            ? "fill-red-500 text-red-500"
-            : "text-white"
+          favorite ? "fill-red-500 text-red-500" : "text-white"
         }`}
       />
     </button>
